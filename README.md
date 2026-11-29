@@ -19,3 +19,19 @@
 
 
 # ნაწილი 2
+
+
+
+1. შექმენით მარტივი Python სკრიპტი.
+[script](app.py)
+2. შექმენით Dockerfile.
+[dockerfile](Dockerfile)
+3. ააწყვეთ (Build) Docker იმიჯი.
+![buiild screen](/screenshots/Screenshot%202026-11-29%20135825.png)
+4. გაუშვით კონტეინერი შექმნილი იმიჯიდან.
+![buiild screen](/screenshots/Screenshot%202026-11-29%20135851.png)
+
+5. მიანიჭეთ იმიჯს თეგი (Tag) და გამოიტანეთ ყველა იმიჯის სია.
+
+![buiild screen](/screenshots/Screenshot%202026-11-29%20140014.png)
+
